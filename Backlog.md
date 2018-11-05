@@ -1,4 +1,5 @@
 User Stories
+
 | ID            |  Description  | Status|
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
@@ -6,6 +7,7 @@ User Stories
 | zebra stripes | are neat      |    $1 |
 
 Tasks
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
@@ -13,6 +15,7 @@ Tasks
 | zebra stripes | are neat      |    $1 |
 
 Bugs
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
